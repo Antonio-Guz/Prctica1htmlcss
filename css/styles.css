@@ -1,0 +1,96 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    
+}
+
+header{
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+    background-color: rgb(255, 217, 2);
+}
+
+nav{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    transition: 0.7;
+
+    padding: 16px;
+    transition: 0.7s;
+    border-radius: 10px;
+}
+
+nav a:hover{
+    background-color: rgb(0, 0, 0);
+    color: #fff;
+}
+
+nav img{
+    height: 150px;
+}
+
+.banner {
+    height: 90vh;
+    width: 100%;
+    background-image: url(../img/Banner.png) ;
+    background-size: cover ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+} 
+
+.banner h1{
+    color: #fff;
+    font-size: 100px;
+}
+
+.banner h2{
+    color: #fff;
+}
+.banner a{
+    text-decoration: none;
+    color: #000000;
+    background-color:  rgb(255, 217, 2);
+    padding: 16px;
+    transition: 0.7s;
+
+    border-radius: 10px;
+}
+
+.banner a:hover{
+    background-color: rgb(0, 0, 0);
+    color: #fff;
+     transform: scale(1.5);
+}
+
+.servicies{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 10px;
+}
+.card-service{
+    width: 400px;
+    background-color:rgb(255, 217, 2) ;
+    border-radius: 20px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 600px;
+}
+
+.card-service img{
+    max-width: 250px;
+    border-radius: 20px;
+}
+
+.card-service p{
+    font-size: 25px;
+}
